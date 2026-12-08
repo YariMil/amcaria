@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local editor / OS files
+.DS_Store
+*.local
+dist-ssr
+
+# Wrangler (local D1 database, secrets for local dev)
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.claude

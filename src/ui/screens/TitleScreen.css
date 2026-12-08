@@ -1,0 +1,33 @@
+.title-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.title-screen h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 0.04em;
+}
+
+.title-screen__subtitle {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.title-screen__status {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  opacity: 0.6;
+}
+
+.button {
+  margin: 0;
+  font-size: 1.25rem;
+  color: blue;
+  font-style: italic;
+}

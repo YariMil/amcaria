@@ -2,7 +2,7 @@ This project is for Amcaria: The Political Campaign, a New Campaign Trail style 
 
 Refer to the AmcariaPlan.md document when making decisions about how to code certain game components.
 
-- **Frontend:** React 18 + TypeScript + Vite, React Router, plain CSS (no Tailwind).
+- **Frontend:** React 19 + TypeScript + Vite, React Router, plain CSS (no Tailwind).
   Source lives in `src/`
 - **Backend:** a Cloudflare Worker in `worker/index.ts`, configured by `wrangler.jsonc`.
 - **Database:** Cloudflare D1, with SQL migrations in `migrations/`. Add new

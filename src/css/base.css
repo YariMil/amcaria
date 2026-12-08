@@ -1,0 +1,28 @@
+/* Global base styles. Theme colors move to themes.css once the UI is designed. */
+:root {
+  --text: #1f1d24;
+  --bg: #fbfaf7;
+
+  font: 16px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #eceae4;
+    --bg: #16171d;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}

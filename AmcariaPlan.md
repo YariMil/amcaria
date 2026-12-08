@@ -1169,5 +1169,3 @@ The build is 16 steps (0 to 15), each one small enough to finish, test and revie
 - [ ] Step 13: Cloudflare backend
 - [ ] Step 14: Content expansion and balance
 - [ ] Step 15: Polish and launch
-
-**Where to start.** Step 0 needs two things from you: a Cloudflare account (the free plan is enough to start, and I can walk you through creating the Worker and D1 database) and whether you want the repository on GitHub, which lets Cloudflare build and deploy on every push. Everything else I can decide and note. After Step 0, Steps 1 and 2 give us a tested engine before any screen exists, which is the cheapest place to catch design mistakes.
