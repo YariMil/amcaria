@@ -1,0 +1,11 @@
+[
+  { "id": "trade", "name": "Trade and markets", "negativePole": "Protect domestic industry (tariffs, quotas)", "positivePole": "Open markets and free trade" },
+  { "id": "taxes", "name": "Taxes and public investment", "negativePole": "Low taxes, lean government", "positivePole": "Higher taxes, large public investment" },
+  { "id": "labor", "name": "Labor and regulation", "negativePole": "Flexible markets, light regulation", "positivePole": "Strong worker protections and regulation" },
+  { "id": "energy", "name": "Energy and resources", "negativePole": "Maximize extraction", "positivePole": "Rapid green transition" },
+  { "id": "tech", "name": "Technology and automation", "negativePole": "Protect jobs, restrain automation", "positivePole": "Accelerate innovation and automation" },
+  { "id": "defense", "name": "Defense and security", "negativePole": "Restrained, smaller military", "positivePole": "Strong, well-funded military" },
+  { "id": "social", "name": "Social programs", "negativePole": "Market-based, personal responsibility", "positivePole": "Expansive public health, pension and education programs" },
+  { "id": "federal", "name": "Federal power", "negativePole": "Regional autonomy", "positivePole": "Strong national standards" },
+  { "id": "foreign", "name": "Global engagement", "negativePole": "Isolation: Amcaria first", "positivePole": "Global advocate for democracy" }
+]

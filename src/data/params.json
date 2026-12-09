@@ -1,0 +1,91 @@
+{
+  "electoral": {
+    "totalElectoralVotes": 147,
+    "votesToWin": 74,
+    "votersPerElectoralVote": 250000,
+    "generalElectionWeeks": 12
+  },
+  "issueWeights": {
+    "first": 0.28,
+    "second": 0.20,
+    "third": 0.14
+  },
+  "clarity": {
+    "slider": 0.60,
+    "foundingPlank": 0.90,
+    "outline": 0.80,
+    "plan": 0.90,
+    "signature": 1.00
+  },
+  "keyBloc": {
+    "coreBonus": 8,
+    "adCostDiscount": 0.15,
+    "contestedPlankGap": 60,
+    "contestedPlankPenalty": 4
+  },
+  "support": {
+    "policyWeight": 90,
+    "logisticScale": 22,
+    "credibilityCoefficient": 0.15,
+    "momentumCoefficient": 0.5,
+    "homeStateBonus": 3,
+    "homeRegionBonus": 1,
+    "runningMateHomeBonus": 2
+  },
+  "momentum": {
+    "decay": 0.8,
+    "bandwagonCoefficient": 0.15,
+    "min": -10,
+    "max": 10
+  },
+  "ads": {
+    "amplitude": 12,
+    "scale": 6,
+    "attackAmplitude": 10,
+    "retention": 0.7,
+    "fieldOfficeReductionPerLevel": 0.08
+  },
+  "decay": {
+    "buzzRetention": 0.65,
+    "eventRetention": 0.90
+  },
+  "turnout": {
+    "fieldOfficePerLevel": 0.03,
+    "enthusiasmCoefficient": 0.002,
+    "enthusiasmCap": 20,
+    "keyBlocBonus": 0.02,
+    "min": 0.20,
+    "max": 0.95
+  },
+  "undecided": {
+    "floor": 0.02,
+    "startExtra": 0.10,
+    "electionDay": 0.03,
+    "breakPerEdgePoint": 0.004,
+    "breakMin": 0.35,
+    "breakMax": 0.65,
+    "retireeBreakBonus": 0.02
+  },
+  "noise": {
+    "electionNational": 1.5,
+    "electionState": 1.8,
+    "statePoll": 1.8,
+    "nationalPoll": 0.9,
+    "crosstab": 3.5,
+    "dataGuruScale": 0.7,
+    "dataGuruInternal": 0.5
+  },
+  "swingProfile": {
+    "shareJitterSd": 0.12,
+    "shareJitterClamp": 0.25,
+    "moodSd": 2.0,
+    "moodClamp": 4,
+    "salienceMin": 0.85,
+    "salienceMax": 1.15,
+    "closeMargin": 4,
+    "leanMargin": 8,
+    "minCloseStates": 6,
+    "maxCloseStates": 9,
+    "minLeanStates": 3
+  }
+}

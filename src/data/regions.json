@@ -1,0 +1,21 @@
+{
+  "regions": [
+    { "id": "HC", "name": "Harbor Coast", "economicStory": "Ports, trade, finance, professional services; the capital metro is Meridia", "swingConflict": "Open trade versus dock and shipping jobs" },
+    { "id": "IB", "name": "Iron Belt", "economicStory": "Interior mines and smelting", "swingConflict": "Mine output versus safety and green transition" },
+    { "id": "NW", "name": "Northern Works", "economicStory": "Heavy industry that is losing ground to automation and a rising tech sector", "swingConflict": "Protect factory jobs versus welcome automation" },
+    { "id": "CV", "name": "Crescent Valley", "economicStory": "Tech corridor and universities", "swingConflict": "Innovation and energy transition versus the cost of living" },
+    { "id": "GP", "name": "Golden Plains", "economicStory": "Farming and ranching, export crops", "swingConflict": "Export access versus regional autonomy and taxes" },
+    { "id": "BL", "name": "Borderlands", "economicStory": "Cross-border trade, customs, security; many veterans", "swingConflict": "Border commerce versus security spending" },
+    { "id": "IT", "name": "Island Territories", "economicStory": "Tourism and fishing; storm exposure", "swingConflict": "Autonomy and conservation versus tourism growth" },
+    { "id": "HR", "name": "Highland Reach", "economicStory": "Energy and resource extraction", "swingConflict": "Extraction jobs versus the transition" }
+  ],
+  "adjacency": [
+    ["HR", "NW"], ["HR", "IB"], ["HR", "GP"],
+    ["NW", "IB"], ["NW", "CV"],
+    ["CV", "HC"],
+    ["IB", "GP"], ["IB", "HC"],
+    ["GP", "BL"], ["GP", "HC"],
+    ["BL", "HC"], ["BL", "IT"],
+    ["HC", "IT"]
+  ]
+}

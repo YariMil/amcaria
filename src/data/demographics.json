@@ -1,0 +1,86 @@
+[
+  {
+    "id": "vet", "name": "Veterans", "description": "Former service members and military families",
+    "baseTurnout": 0.72, "volatility": 0.8,
+    "perk": "Start with +8 credibility; defense cards cost 1 less research action point",
+    "ideals": { "trade": -10, "taxes": -20, "labor": 0, "energy": -20, "tech": 0, "defense": 80, "social": 30, "federal": 40, "foreign": 10 },
+    "topIssues": ["defense", "social", "foreign"]
+  },
+  {
+    "id": "sbo", "name": "Small Business Owners", "description": "Shopkeepers, contractors, family firms",
+    "baseTurnout": 0.66, "volatility": 1.0,
+    "perk": "+$0.25M weekly small-donor income",
+    "ideals": { "trade": 20, "taxes": -60, "labor": -40, "energy": -10, "tech": 30, "defense": 10, "social": -30, "federal": -30, "foreign": 0 },
+    "topIssues": ["taxes", "labor", "federal"]
+  },
+  {
+    "id": "lbo", "name": "Large Business Owners", "description": "Executives, big employers, finance, shipping",
+    "baseTurnout": 0.70, "volatility": 0.7,
+    "perk": "+$0.60M weekly donations, but the opposition's attack ads against you are 20% stronger",
+    "ideals": { "trade": 80, "taxes": -70, "labor": -70, "energy": -20, "tech": 70, "defense": 20, "social": -60, "federal": 0, "foreign": 50 },
+    "topIssues": ["taxes", "trade", "labor"]
+  },
+  {
+    "id": "far", "name": "Farmers and Ranchers", "description": "Crop and livestock operators, ag co-ops",
+    "baseTurnout": 0.68, "volatility": 0.8,
+    "perk": "Field offices cost 30% less",
+    "ideals": { "trade": 10, "taxes": -30, "labor": -20, "energy": -30, "tech": -10, "defense": 20, "social": -10, "federal": -50, "foreign": -20 },
+    "topIssues": ["trade", "federal", "taxes"]
+  },
+  {
+    "id": "erw", "name": "Energy and Resource Workers", "description": "Miners, drillers, line crews, loggers",
+    "baseTurnout": 0.58, "volatility": 0.9,
+    "perk": "Field offices in Iron Belt and Highland Reach states start at level 1",
+    "ideals": { "trade": -20, "taxes": -10, "labor": 30, "energy": -80, "tech": -30, "defense": 20, "social": 10, "federal": -30, "foreign": -10 },
+    "topIssues": ["energy", "labor", "tech"]
+  },
+  {
+    "id": "ind", "name": "Industrial Workers", "description": "Factory, dock and trades labor, often unionized",
+    "baseTurnout": 0.60, "volatility": 1.1,
+    "perk": "Field offices raise turnout 25% more",
+    "ideals": { "trade": -70, "taxes": 20, "labor": 70, "energy": -20, "tech": -60, "defense": 20, "social": 40, "federal": 10, "foreign": -20 },
+    "topIssues": ["trade", "labor", "tech"]
+  },
+  {
+    "id": "fsh", "name": "Island Fishers", "description": "Fishing crews, boat operators, processors (also found in Saltmarsh)",
+    "baseTurnout": 0.55, "volatility": 1.0,
+    "perk": "Visits to states with 6 or fewer electoral votes are 50% stronger",
+    "ideals": { "trade": 0, "taxes": -10, "labor": 10, "energy": 40, "tech": -10, "defense": 30, "social": 20, "federal": -60, "foreign": 30 },
+    "topIssues": ["energy", "federal", "foreign"]
+  },
+  {
+    "id": "yth", "name": "Urban Youth", "description": "Under-30 city residents, students, renters",
+    "baseTurnout": 0.42, "volatility": 1.2,
+    "perk": "+1 staff hour (action point) each week from volunteers",
+    "ideals": { "trade": 30, "taxes": 50, "labor": 50, "energy": 80, "tech": 60, "defense": -40, "social": 70, "federal": 20, "foreign": 40 },
+    "topIssues": ["social", "energy", "taxes"]
+  },
+  {
+    "id": "tec", "name": "Tech and Professionals", "description": "Engineers, researchers, designers, lawyers, analysts",
+    "baseTurnout": 0.62, "volatility": 1.0,
+    "perk": "Digital ads 25% more effective; research finishes 1 week sooner",
+    "ideals": { "trade": 60, "taxes": 10, "labor": -10, "energy": 50, "tech": 90, "defense": -10, "social": 30, "federal": 20, "foreign": 50 },
+    "topIssues": ["tech", "trade", "energy"]
+  },
+  {
+    "id": "srv", "name": "Service and Tourism Workers", "description": "Hospitality, retail, care and gig workers",
+    "baseTurnout": 0.50, "volatility": 1.2,
+    "perk": "Rallies cost 40% less funds",
+    "ideals": { "trade": 30, "taxes": 10, "labor": 40, "energy": 20, "tech": -10, "defense": 0, "social": 40, "federal": 0, "foreign": 20 },
+    "topIssues": ["labor", "social", "taxes"]
+  },
+  {
+    "id": "ret", "name": "Retirees", "description": "Pension households of all backgrounds",
+    "baseTurnout": 0.78, "volatility": 0.7,
+    "perk": "On election day, undecided voters break 2 points more toward you",
+    "ideals": { "trade": 0, "taxes": -10, "labor": 0, "energy": -10, "tech": -20, "defense": 30, "social": 80, "federal": 20, "foreign": 0 },
+    "topIssues": ["social", "taxes", "defense"]
+  },
+  {
+    "id": "sub", "name": "Suburban Families", "description": "Homeowning households with children",
+    "baseTurnout": 0.65, "volatility": 1.3,
+    "perk": "Positive event effects are 20% stronger",
+    "ideals": { "trade": 20, "taxes": -10, "labor": 10, "energy": 10, "tech": 20, "defense": 10, "social": 40, "federal": 10, "foreign": 10 },
+    "topIssues": ["taxes", "social", "tech"]
+  }
+]
