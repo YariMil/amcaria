@@ -17,18 +17,18 @@ export const BLOC_IDS = [
 ] as const
 export type BlocId = (typeof BLOC_IDS)[number]
 
-export const REGION_IDS = ['HC', 'IB', 'NW', 'CV', 'GP', 'BL', 'IT', 'HR'] as const
+export const REGION_IDS = ['NA', 'CL', 'FR', 'SV', 'WP', 'CC', 'LA', 'DM'] as const
 export type RegionId = (typeof REGION_IDS)[number]
 
 export const STATE_IDS = [
-  'meridia', 'saltmarsh', 'kestrel_bay',
-  'ironvale', 'cinder_ridge',
-  'steelhaven', 'northmark', 'kettleton',
-  'lumen', 'crescent',
-  'harlan', 'goldfield',
-  'calder', 'redrock',
-  'pearl_isles', 'coral_cay',
-  'highmoor', 'basalt',
+  'andilan', 'seamarsh', 'connoly_bay',
+  'coppervein', 'redmond',
+  'haventill', 'autrogan', 'kettleman',
+  'ludomia', 'solonia',
+  'harlan', 'millonia',
+  'new_corvana', 'alabaska',
+  'isaacs_isles', 'cullen_cove',
+  'northmoor', 'sandraska',
 ] as const
 export type StateId = (typeof STATE_IDS)[number]
 

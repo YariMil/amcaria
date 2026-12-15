@@ -188,49 +188,49 @@ Amcaria has 8 regions and 18 states worth 147 electoral votes (74 to win), with 
 
 | Id | Region | States | Economic story | Swing conflict |
 | --- | --- | --- | --- | --- |
-| HC | Harbor Coast | Meridia, Saltmarsh, Kestrel Bay | Ports, trade, finance, professional services; the capital metro is Meridia | Open trade versus dock and shipping jobs |
-| IB | Iron Belt | Ironvale, Cinder Ridge | Interior mines and smelting | Mine output versus safety and green transition |
-| NW | Northern Works | Steelhaven, Northmark, Kettleton | Heavy industry that is losing ground to automation and a rising tech sector | Protect factory jobs versus welcome automation |
-| CV | Crescent Valley | Lumen, Crescent | Tech corridor and universities | Innovation and energy transition versus the cost of living |
-| GP | Golden Plains | Harlan, Goldfield | Farming and ranching, export crops | Export access versus regional autonomy and taxes |
-| BL | Borderlands | Calder, Redrock | Cross-border trade, customs, security; many veterans | Border commerce versus security spending |
-| IT | Island Territories | Pearl Isles, Coral Cay | Tourism and fishing; storm exposure | Autonomy and conservation versus tourism growth |
-| HR | Highland Reach | Highmoor, Basalt | Energy and resource extraction | Extraction jobs versus the transition |
+| NA | New Amland | Andilan, Seamarsh, Connoly Bay | Ports, trade, finance, professional services; the capital metro is Andilan | Open trade versus dock and shipping jobs |
+| CL | Copper Lane | Coppervein, Redmond | Interior mines and smelting | Mine output versus safety and green transition |
+| FR | Factory Row | Haventill, Autrogan, Kettleman | Heavy industry that is losing ground to automation and a rising tech sector | Protect factory jobs versus welcome automation |
+| SV | Southstar Valley | Ludomia, Solonia | Tech corridor and universities | Innovation and energy transition versus the cost of living |
+| WP | Whitegrain Plains | Harlan, Millonia | Farming and ranching, export crops | Export access versus regional autonomy and taxes |
+| CC | Corvana Corridor | New Corvana, Alabaska | Cross-border trade, customs, security; many veterans | Border commerce versus security spending |
+| LA | Lillypearl Archipelago | Isaac's Isles, Cullen Cove | Tourism and fishing; storm exposure | Autonomy and conservation versus tourism growth |
+| DM | Dunn Mountains | Northmoor, Sandraska | Energy and resource extraction | Extraction jobs versus the transition |
 
 **States** (EV = electoral votes; Media = ad cost index; Tile = starting column,row on the tile map)
 
 | Id | State | Region | EV | Media | Tile | Local hooks for events |
 | --- | --- | --- | --- | --- | --- | --- |
-| meridia | Meridia | HC | 16 | 1.5 | 5,1 | Capital metro, port expansion, housing costs |
-| saltmarsh | Saltmarsh | HC | 9 | 1.1 | 5,2 | Shipping strikes, harbor dredging, cruise ships |
-| kestrel\_bay | Kestrel Bay | HC | 7 | 1.2 | 5,3 | Retiree suburbs, coastal flooding, banks |
-| ironvale | Ironvale | IB | 11 | 0.9 | 2,1 | Ore prices, smelter emissions |
-| cinder\_ridge | Cinder Ridge | IB | 7 | 0.8 | 3,1 | Mine safety, company towns |
-| steelhaven | Steelhaven | NW | 8 | 0.9 | 1,0 | Aging steel mills, retraining programs |
-| northmark | Northmark | NW | 14 | 1.3 | 2,0 | Auto plants, a robotics factory deal |
-| kettleton | Kettleton | NW | 10 | 1.0 | 3,0 | Union halls, a data-center proposal |
-| lumen | Lumen | CV | 6 | 1.1 | 4,0 | Startup incubators, rent spikes |
-| crescent | Crescent | CV | 12 | 1.4 | 5,0 | Research universities, chip fabs, student debt |
-| harlan | Harlan | GP | 5 | 0.7 | 2,2 | Drought, irrigation rights |
-| goldfield | Goldfield | GP | 9 | 0.8 | 3,2 | Grain exports, rail freight rates |
-| calder | Calder | BL | 8 | 1.0 | 2,3 | Customs delays, base closure rumors |
-| redrock | Redrock | BL | 6 | 0.8 | 3,3 | Border security, cross-border commuters |
-| pearl\_isles | Pearl Isles | IT | 4 | 1.0 | 6,4 | Resorts, reef protection, hurricanes |
-| coral\_cay | Coral Cay | IT | 4 | 0.9 | 7,4 | Fishing quotas, ferry service |
-| highmoor | Highmoor | HR | 6 | 0.8 | 0,1 | Gas fields, wind-farm proposals |
-| basalt | Basalt | HR | 5 | 0.7 | 0,2 | Mining leases, dam repairs |
+| andilan | Andilan | NA | 16 | 1.5 | 5,1 | Capital metro, port expansion, housing costs |
+| seamarsh | Seamarsh | NA | 9 | 1.1 | 5,2 | Shipping strikes, harbor dredging, cruise ships |
+| connoly\_bay | Connoly Bay | NA | 7 | 1.2 | 5,3 | Retiree suburbs, coastal flooding, banks |
+| coppervein | Coppervein | CL | 11 | 0.9 | 2,1 | Mining prices, smelter emissions |
+| redmond | Redmond | CL | 7 | 0.8 | 3,1 | Mine safety, company towns |
+| haventill | Haventill | FR | 8 | 0.9 | 1,0 | Aging steel mills, retraining programs |
+| autrogan | Autrogan | FR | 14 | 1.3 | 2,0 | Auto plants, a robotics factory deal |
+| kettleman | Kettleman | FR | 10 | 1.0 | 3,0 | Union halls, a data-center proposal |
+| ludomia | Ludomia | SV | 6 | 1.1 | 4,0 | Startup incubators, rent spikes |
+| solonia | Solonia | SV | 12 | 1.4 | 5,0 | Research universities, chip fabs, student debt |
+| harlan | Harlan | WP | 5 | 0.7 | 2,2 | Drought, irrigation rights |
+| millonia | Millonia | WP | 9 | 0.8 | 3,2 | Grain exports, rail freight rates |
+| new\_corvana | New Corvana | CC | 8 | 1.0 | 2,3 | Customs delays, base closure rumors |
+| alabaska | Alabaska | CC | 6 | 0.8 | 3,3 | Border security, cross-border commuters |
+| isaacs\_isles | Isaac's Isles | LA | 4 | 1.0 | 6,4 | Resorts, reef protection, hurricanes |
+| cullen\_cove | Cullen Cove | LA | 4 | 0.9 | 7,4 | Fishing quotas, ferry service |
+| northmoor | Northmoor | DM | 6 | 0.8 | 0,1 | Gas fields, wind-farm proposals |
+| sandraska | Sandraska | DM | 5 | 0.7 | 0,2 | Mining leases, dam repairs |
 
 The 18 values sum to 147 electoral votes.
 
-**Map.** For v1, use a tile-grid cartogram (one equal-sized tile per state, labeled with its EV) on an 8-column by 5-row grid. It avoids drawing real geography, scales to any screen, and stays readable when small states matter. Tile positions are in the table above. Decorative empty tiles at (4,1), (4,2), (4,3) are water ("Lake Aster" and "Marrow Bay") and the Borderlands touch the southern edge (the neighboring country, Corvania). Region borders are drawn as thicker lines, and the player can toggle a region color overlay.
+**Map.** For v1, use a tile-grid cartogram (one equal-sized tile per state, labeled with its EV) on an 8-column by 5-row grid. It avoids drawing real geography, scales to any screen, and stays readable when small states matter. Tile positions are in the table above. Decorative empty tiles at (4,1), (4,2), (4,3) are water ("Lake Aster" and "Marrow Bay") and the Corvana Corridor touches the southern edge (the neighboring country, Corvania). Region borders are drawn as thicker lines, and the player can toggle a region color overlay.
 
-**Region adjacency** (used for ad and visit spillover in Section 8): HR–NW, HR–IB, HR–GP, NW–IB, NW–CV, CV–HC, IB–GP, IB–HC, GP–BL, GP–HC, BL–HC, HC–IT, BL–IT.
+**Region adjacency** (used for ad and visit spillover in Section 8): DM–FR, DM–CL, DM–WP, FR–CL, FR–SV, SV–NA, CL–WP, CL–NA, WP–CC, WP–NA, CC–NA, NA–LA, CC–LA.
 
 **Foreign setting** (used by the foreign policy thread in Section 5)
 
 | Name | Role |
 | --- | --- |
-| Corvania | Large southern neighbor and main trading partner, across the Borderlands |
+| Corvania | Large southern neighbor and main trading partner, across the Corvana Corridor |
 | Aldermark | Young overseas democracy under pressure from a larger power |
 | Karsh Federation | The distant power pressuring Aldermark; neither villain nor friend in the text, just a rival |
 
@@ -246,9 +246,9 @@ There are 12 demographic blocs; each state is a mix of all 12 whose shares sum t
 | sbo | Small Business Owners | Shopkeepers, contractors, family firms | 0.66 | 1.0 | +$0.25M weekly small-donor income |
 | lbo | Large Business Owners | Executives, big employers, finance, shipping | 0.70 | 0.7 | +$0.60M weekly donations, but the opposition's attack ads against you are 20% stronger |
 | far | Farmers and Ranchers | Crop and livestock operators, ag co-ops | 0.68 | 0.8 | Field offices cost 30% less |
-| erw | Energy and Resource Workers | Miners, drillers, line crews, loggers | 0.58 | 0.9 | Field offices in Iron Belt and Highland Reach states start at level 1 |
+| erw | Energy and Resource Workers | Miners, drillers, line crews, loggers | 0.58 | 0.9 | Field offices in Copper Lane and Dunn Mountains states start at level 1 |
 | ind | Industrial Workers | Factory, dock and trades labor, often unionized | 0.60 | 1.1 | Field offices raise turnout 25% more |
-| fsh | Island Fishers | Fishing crews, boat operators, processors (also found in Saltmarsh) | 0.55 | 1.0 | Visits to states with 6 or fewer electoral votes are 50% stronger |
+| fsh | Island Fishers | Fishing crews, boat operators, processors (also found in Seamarsh) | 0.55 | 1.0 | Visits to states with 6 or fewer electoral votes are 50% stronger |
 | yth | Urban Youth | Under-30 city residents, students, renters | 0.42 | 1.2 | +1 staff hour (action point) each week from volunteers |
 | tec | Tech and Professionals | Engineers, researchers, designers, lawyers, analysts | 0.62 | 1.0 | Digital ads 25% more effective; research finishes 1 week sooner |
 | srv | Service and Tourism Workers | Hospitality, retail, care and gig workers | 0.50 | 1.2 | Rallies cost 40% less funds |
@@ -282,24 +282,24 @@ The four most persuadable blocs are Suburban Families, Urban Youth, Service and 
 
 | State | vet | sbo | lbo | far | erw | ind | fsh | yth | tec | srv | ret | sub |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| meridia | 4 | 9 | 6 | 0 | 1 | 6 | 2 | 18 | 16 | 15 | 9 | 14 |
-| saltmarsh | 7 | 10 | 4 | 1 | 3 | 13 | 8 | 11 | 7 | 16 | 10 | 10 |
-| kestrel\_bay | 6 | 11 | 8 | 1 | 1 | 5 | 3 | 9 | 12 | 11 | 14 | 19 |
-| ironvale | 8 | 9 | 3 | 2 | 22 | 20 | 0 | 6 | 2 | 9 | 12 | 7 |
-| cinder\_ridge | 9 | 8 | 2 | 4 | 28 | 14 | 0 | 5 | 1 | 8 | 14 | 7 |
-| steelhaven | 8 | 8 | 3 | 2 | 6 | 25 | 1 | 7 | 4 | 12 | 14 | 10 |
-| northmark | 6 | 8 | 5 | 1 | 3 | 28 | 0 | 8 | 8 | 12 | 11 | 10 |
-| kettleton | 7 | 9 | 3 | 2 | 4 | 27 | 0 | 7 | 5 | 12 | 14 | 10 |
-| lumen | 4 | 10 | 4 | 2 | 2 | 9 | 0 | 16 | 20 | 12 | 8 | 13 |
-| crescent | 3 | 8 | 6 | 0 | 1 | 5 | 0 | 20 | 27 | 11 | 6 | 13 |
+| andilan | 4 | 9 | 6 | 0 | 1 | 6 | 2 | 18 | 16 | 15 | 9 | 14 |
+| seamarsh | 7 | 10 | 4 | 1 | 3 | 13 | 8 | 11 | 7 | 16 | 10 | 10 |
+| connoly\_bay | 6 | 11 | 8 | 1 | 1 | 5 | 3 | 9 | 12 | 11 | 14 | 19 |
+| coppervein | 8 | 9 | 3 | 2 | 22 | 20 | 0 | 6 | 2 | 9 | 12 | 7 |
+| redmond | 9 | 8 | 2 | 4 | 28 | 14 | 0 | 5 | 1 | 8 | 14 | 7 |
+| haventill | 8 | 8 | 3 | 2 | 6 | 25 | 1 | 7 | 4 | 12 | 14 | 10 |
+| autrogan | 6 | 8 | 5 | 1 | 3 | 28 | 0 | 8 | 8 | 12 | 11 | 10 |
+| kettleman | 7 | 9 | 3 | 2 | 4 | 27 | 0 | 7 | 5 | 12 | 14 | 10 |
+| ludomia | 4 | 10 | 4 | 2 | 2 | 9 | 0 | 16 | 20 | 12 | 8 | 13 |
+| solonia | 3 | 8 | 6 | 0 | 1 | 5 | 0 | 20 | 27 | 11 | 6 | 13 |
 | harlan | 9 | 10 | 2 | 32 | 6 | 4 | 0 | 4 | 2 | 8 | 16 | 7 |
-| goldfield | 8 | 10 | 3 | 24 | 5 | 7 | 0 | 5 | 3 | 9 | 14 | 12 |
-| calder | 14 | 14 | 4 | 8 | 5 | 8 | 0 | 8 | 3 | 12 | 12 | 12 |
-| redrock | 16 | 13 | 3 | 11 | 8 | 6 | 0 | 7 | 2 | 11 | 13 | 10 |
-| pearl\_isles | 5 | 12 | 3 | 2 | 1 | 3 | 20 | 9 | 4 | 28 | 10 | 3 |
-| coral\_cay | 4 | 13 | 4 | 3 | 1 | 2 | 24 | 8 | 3 | 27 | 9 | 2 |
-| highmoor | 8 | 9 | 5 | 6 | 27 | 10 | 0 | 5 | 3 | 8 | 10 | 9 |
-| basalt | 9 | 8 | 4 | 8 | 31 | 8 | 0 | 4 | 2 | 8 | 11 | 7 |
+| millonia | 8 | 10 | 3 | 24 | 5 | 7 | 0 | 5 | 3 | 9 | 14 | 12 |
+| new\_corvana | 14 | 14 | 4 | 8 | 5 | 8 | 0 | 8 | 3 | 12 | 12 | 12 |
+| alabaska | 16 | 13 | 3 | 11 | 8 | 6 | 0 | 7 | 2 | 11 | 13 | 10 |
+| isaacs\_isles | 5 | 12 | 3 | 2 | 1 | 3 | 20 | 9 | 4 | 28 | 10 | 3 |
+| cullen\_cove | 4 | 13 | 4 | 3 | 1 | 2 | 24 | 8 | 3 | 27 | 9 | 2 |
+| northmoor | 8 | 9 | 5 | 6 | 27 | 10 | 0 | 5 | 3 | 8 | 10 | 9 |
+| sandraska | 9 | 8 | 4 | 8 | 31 | 8 | 0 | 4 | 2 | 8 | 11 | 7 |
 
 Electorate size for the popular vote is `EV x 250,000` eligible voters per state (so 36.75 million nationally).
 
@@ -424,14 +424,14 @@ The player builds a party in five steps; when the primary ends, the game generat
 
 | Id | Backstory | Home state | Bonus | Liability |
 | --- | --- | --- | --- | --- |
-| decorated\_veteran | Decorated veteran | Calder | +3 with Veterans, +1 Discipline | -1 with Urban Youth |
-| foundry\_foreman | Former foundry foreman | Northmark | +3 with Industrial Workers, +1 with Energy and Resource Workers | -1 with Tech and Professionals |
-| farm\_governor | Farm-raised governor | Goldfield | +3 with Farmers and Ranchers, +1 with Retirees | -1 with Urban Youth |
-| harbor\_prosecutor | Harbor prosecutor | Saltmarsh | +2 with Suburban Families, +1 with Small Business Owners | -1 with Large Business Owners |
-| startup\_founder | Startup founder | Crescent | +3 with Tech and Professionals, +1 with Small Business Owners and Urban Youth | -2 with Industrial Workers |
-| island\_biologist | Island marine biologist | Pearl Isles | +3 with Island Fishers, +1 with Urban Youth | -2 with Energy and Resource Workers |
-| union\_organizer | Union organizer | Ironvale | +2 with Industrial Workers and Service and Tourism Workers | -3 with Large Business Owners |
-| shipping\_heir | Shipping-fortune heir | Meridia | +3 with Large Business Owners, +1 with Small Business Owners | -2 with Industrial Workers, -5 starting credibility |
+| decorated\_veteran | Decorated veteran | New Corvana | +3 with Veterans, +1 Discipline | -1 with Urban Youth |
+| foundry\_foreman | Former foundry foreman | Autrogan | +3 with Industrial Workers, +1 with Energy and Resource Workers | -1 with Tech and Professionals |
+| farm\_governor | Farm-raised governor | Millonia | +3 with Farmers and Ranchers, +1 with Retirees | -1 with Urban Youth |
+| harbor\_prosecutor | Harbor prosecutor | Seamarsh | +2 with Suburban Families, +1 with Small Business Owners | -1 with Large Business Owners |
+| startup\_founder | Startup founder | Solonia | +3 with Tech and Professionals, +1 with Small Business Owners and Urban Youth | -2 with Industrial Workers |
+| island\_biologist | Island marine biologist | Isaac's Isles | +3 with Island Fishers, +1 with Urban Youth | -2 with Energy and Resource Workers |
+| union\_organizer | Union organizer | Coppervein | +2 with Industrial Workers and Service and Tourism Workers | -3 with Large Business Owners |
+| shipping\_heir | Shipping-fortune heir | Andilan | +3 with Large Business Owners, +1 with Small Business Owners | -2 with Industrial Workers, -5 starting credibility |
 
 Bonuses and liabilities are support points applied nationwide to that bloc (Section 10, term `cand`).
 
@@ -509,11 +509,11 @@ Each contest uses the same support model as the general (Section 10), with candi
 
 | Contest | Week | States | EV | Delegates |
 | --- | --- | --- | --- | --- |
-| 1 Opening Contest | P1 | Goldfield, Pearl Isles | 13 | 130 |
-| 2 Highland Round | P2 | Highmoor, Calder, Lumen | 20 | 200 |
-| 3 Industrial Round | P3 | Ironvale, Cinder Ridge, Steelhaven, Kettleton | 36 | 360 |
-| 4 Heartland Round | P4 | Harlan, Basalt, Saltmarsh, Redrock, Coral Cay | 29 | 290 |
-| 5 Grand Tuesday | P5 | Meridia, Northmark, Crescent, Kestrel Bay | 49 | 490 |
+| 1 Opening Contest | P1 | Millonia, Isaac's Isles | 13 | 130 |
+| 2 Highland Round | P2 | Northmoor, New Corvana, Ludomia | 20 | 200 |
+| 3 Industrial Round | P3 | Coppervein, Redmond, Haventill, Kettleman | 36 | 360 |
+| 4 Heartland Round | P4 | Harlan, Sandraska, Seamarsh, Alabaska, Cullen Cove | 29 | 290 |
+| 5 Grand Tuesday | P5 | Andilan, Autrogan, Solonia, Connoly Bay | 49 | 490 |
 
 Delegates are `10 x EV` per state (1,470 in all; 736 to win), allocated in proportion to vote share among candidates with at least 15% in that state. A primary debate is held in week P3.
 
@@ -538,13 +538,13 @@ Delegates are `10 x EV` per state (1,470 in all; 736 to win), allocated in propo
 | Week | Scheduled item |
 | --- | --- |
 | G1 | Convention bounce applies; opposition reveal is visible in polls |
-| G2 | Robotics Deal, beat 1 (Northern Works versus Crescent Valley) |
+| G2 | Robotics Deal, beat 1 (Factory Row versus Southstar Valley) |
 | G3 | Aldermark Crisis, beat 1 (foreign policy) |
-| G4 | Cinder Ridge Collapse, beat 1 (mine safety) |
+| G4 | Redmond Collapse, beat 1 (mine safety) |
 | G5 | **Debate 1: Economy and Industry**; Border Customs Dispute, beat 1 |
 | G6 | Aldermark Crisis, beat 2; Robotics Deal, beat 2 |
-| G7 | Cinder Ridge Collapse, beat 2 |
-| G8 | Hurricane Marisol strikes the Island Territories |
+| G7 | Redmond Collapse, beat 2 |
+| G8 | Hurricane Marisol strikes the Lillypearl Archipelago |
 | G9 | **Debate 2: The World Stage and Security**; Aldermark Crisis, beat 3 |
 | G10 | Border Customs Dispute, beat 2; Robotics Deal, beat 3 |
 | G11 | October Surprise slot: a random scandal, endorsement or shock drawn from the pool |
@@ -615,13 +615,13 @@ Content comes from one tagged pool of hand-written questions and events; the gam
   "kind": "question",
   "stage": ["general"],
   "weeks": [2, 11],
-  "tags": { "issues": ["social", "taxes"], "blocs": ["ret", "sub"], "regions": ["HC"], "states": ["kestrel_bay"] },
+  "tags": { "issues": ["social", "taxes"], "blocs": ["ret", "sub"], "regions": ["NA"], "states": ["connoly_bay"] },
   "requires": {
     "flagsAll": [], "flagsNone": ["pension_answered"],
     "keyBlocsAny": [], "cardIssue": null, "minCredibility": 0
   },
   "weight": 1.0,
-  "speaker": "Marguerite Voss, retired shipping clerk, Kestrel Bay",
+  "speaker": "Marguerite Voss, retired shipping clerk, Connoly Bay",
   "prompt": "The pension fund I paid into for 41 years is $3 billion short. What will you do about it?",
   "answers": [
     { "id": "a", "text": "Guarantee every pension from the national budget.",
@@ -676,9 +676,9 @@ Magnitudes, in support points per bloc: minor 0.5 to 1.5, standard 1.5 to 3, maj
 | Storyline | Weeks | Beats and stakes |
 | --- | --- | --- |
 | Aldermark Crisis | G3, G6, G9 | 1: Karsh forces mass on Aldermark's border; reporters ask whether Amcaria will stand with it. 2: Aldermark asks for aid and air defense; choose full package, defensive aid only, sanctions only, or decline. 3: Outcome by combined commitment (below). Foreign policy salience x1.3 from G3. |
-| Robotics Deal | G2, G6, G10 | 1: A Crescent Valley robotics firm proposes a $2B plant in Northmark: 3,000 jobs created, 5,000 automated. 2: Workers strike in Steelhaven. 3: Jobs numbers arrive; the outcome is "retraining boom" or "hollowed out" depending on the player's tech, labor and social answers. Pits Tech and Professionals against Industrial Workers. |
-| Cinder Ridge Collapse | G4, G7 | 1: A mine collapse traps 14 workers; the response (visit, inquiry, statement) matters. 2: The inquiry finds cost-cutting; choose stricter mine regulation, a voluntary code, or defend the operators. Sets the `mine_reg` flag. |
-| Hurricane Marisol | G8 (plus a recovery event in G9) | A storm hits the Island Territories. A crisis response costs 2 AP or $1.0M. Federal power and social program positions decide how an aid package plays. |
+| Robotics Deal | G2, G6, G10 | 1: A Southstar Valley robotics firm proposes a $2B plant in Autrogan: 3,000 jobs created, 5,000 automated. 2: Workers strike in Haventill. 3: Jobs numbers arrive; the outcome is "retraining boom" or "hollowed out" depending on the player's tech, labor and social answers. Pits Tech and Professionals against Industrial Workers. |
+| Redmond Collapse | G4, G7 | 1: A mine collapse traps 14 workers; the response (visit, inquiry, statement) matters. 2: The inquiry finds cost-cutting; choose stricter mine regulation, a voluntary code, or defend the operators. Sets the `mine_reg` flag. |
+| Hurricane Marisol | G8 (plus a recovery event in G9) | A storm hits the Lillypearl Archipelago. A crisis response costs 2 AP or $1.0M. Federal power and social program positions decide how an aid package plays. |
 | Border Customs Dispute | G5, G10 | 1: Corvania slows cross-border trucks; retaliate, negotiate, or ignore. 2: Settlement or escalation, hitting Farmers and Ranchers, Small Business Owners and Veterans. |
 
 **Aldermark outcome rule.** Each party has a commitment from 0 to 3 (0 = decline, 1 = sanctions only, 2 = defensive aid, 3 = full package; the opposition's is set from its foreign position: +50 or more = 3, +20 to +49 = 2, -19 to +19 = 1, below -19 = 0). Let `S` be their sum. Outcome: **Holds** if `S >= 4`, **Settlement** if `S` is 2 or 3, **Falls** if `S <= 1`.
@@ -839,7 +839,7 @@ After week G12 the game resolves the election in one deterministic step, then pl
 **Election night playback**
 
 1. The map starts uncolored with the 74-vote line shown on a running tally bar (player versus opposition, with popular vote below).
-2. States call in five waves, one region group at a time: Harbor Coast and Island Territories; Crescent Valley and Northern Works; Iron Belt and Golden Plains; Borderlands; Highland Reach.
+2. States call in five waves, one region group at a time: New Amland and Lillypearl Archipelago; Southstar Valley and Factory Row; Copper Lane and Whitegrain Plains; Corvana Corridor; Dunn Mountains.
 3. Within a wave, states are called from the widest margin to the narrowest at about 1.2-second steps. A state with a margin under 1 point shows "too close to call" until the end of its wave, then resolves.
 4. A commentary ticker draws from `data/commentary.json` (about 40 lines keyed to conditions, such as first state called, an upset against a poll lead, the tipping-point state, or a state flipping from the neutral baseline).
 5. Players can fast-forward. The final screen is a victory or concession message, then the breakdown.
@@ -904,7 +904,7 @@ After week G12 the game resolves the election in one deterministic step, then pl
 | 3 The coalition | One line per key bloc | The bloc's final support above or below 55% |
 | 4 The world | Aldermark outcome and the player's commitment | `ald_outcome`, `ald_commit` |
 | 5 Industry | Robotics Deal outcome | `robotics_outcome` flag |
-| 6 The mines | Cinder Ridge outcome | `mine_reg` flag |
+| 6 The mines | Redmond outcome | `mine_reg` flag |
 | 7 The islands | Hurricane response | `hurricane_response` flag |
 | 8 The border | Border dispute outcome | `border_outcome` flag |
 
@@ -1117,7 +1117,7 @@ A standard run is 66 key-bloc pairs x 30 seeds x one bot x one difficulty (1,980
 | Question | Default if you do not say otherwise |
 | --- | --- |
 | Working title of the game | "Amcaria: The Campaign" |
-| Should any states split their electoral votes (Pearl Isles and Coral Cay are the natural candidates)? | No, all winner-take-all in v1 |
+| Should any states split their electoral votes (Isaac's Isles and Cullen Cove are the natural candidates)? | No, all winner-take-all in v1 |
 | Running mate chosen at the convention (my plan) or in the party creator? | At the convention, because it depends on the primary result |
 | Leaderboard names | Optional display name; otherwise "Anonymous Candidate" plus 4 digits |
 | Visual style | Editorial, flat UI with a newspaper-style serif for headings, a muted palette, no illustrations |
@@ -1151,10 +1151,10 @@ The build is 16 steps (0 to 15), each one small enough to finish, test and revie
 | 14 | **Content expansion and balance.** Grow to version 1 content (70 questions, 60 events, 15 beats, 54+12 cards, epilogues), run the harness, tune until the Section 13 targets are met | 12, 13 | L | Content validator clean; every target in Section 13 met on Normal, with Easy and Hard in range |
 | 15 | **Polish and launch.** Tutorial overlay and help, accessibility pass, settings, error handling, performance check, production deploy, launch checklist | 14 | M | Launch checklist complete and the site is live |
 
-**Progress tracker** (tick a step when you have reviewed and accepted it)
+**Progress tracker** (tick a step when you have reviewed and accepted it) (Xs are ticks)
 
-- [ ] Step 0: Scaffold
-- [ ] Step 1: Data foundation
+- [X] Step 0: Scaffold
+- [PARLY] Step 1: Data foundation
 - [ ] Step 2: Simulation core
 - [ ] Step 3: Party creator
 - [ ] Step 4: World and opposition generation

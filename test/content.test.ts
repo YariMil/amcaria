@@ -47,7 +47,7 @@ describe('content data (Step 1)', () => {
 describe('validator catches broken content', () => {
   it('rejects shares that do not sum to 100', () => {
     const errors = errorsAfter((raw) => { raw.states[0].shares.vet += 1 })
-    expect(errors).toContain('states.meridia.shares: sum to 101, expected 100')
+    expect(errors).toContain('states.andilan.shares: sum to 101, expected 100')
   })
 
   it('rejects an electoral vote total other than 147', () => {
@@ -67,8 +67,8 @@ describe('validator catches broken content', () => {
 
   it('rejects a missing or duplicated state', () => {
     const errors = errorsAfter((raw) => { raw.states[1] = raw.states[0] })
-    expect(errors).toContain('states: duplicate id "meridia"')
-    expect(errors).toContain('states: missing id "saltmarsh"')
+    expect(errors).toContain('states: duplicate id "andilan"')
+    expect(errors).toContain('states: missing id "seamarsh"')
   })
 
   it('rejects a missing param', () => {
@@ -78,6 +78,6 @@ describe('validator catches broken content', () => {
 
   it('rejects overlapping map tiles', () => {
     const errors = errorsAfter((raw) => { raw.states[1].tile = { col: 5, row: 1 } })
-    expect(errors).toContain('states.saltmarsh.tile: (5,1) is already used by meridia')
+    expect(errors).toContain('states.seamarsh.tile: (5,1) is already used by andilan')
   })
 })

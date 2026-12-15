@@ -30,7 +30,7 @@
   {
     "id": "erw", "name": "Energy and Resource Workers", "description": "Miners, drillers, and loggers",
     "baseTurnout": 0.58, "volatility": 0.9,
-    "perk": "Field offices in Iron Belt and Highland Reach states start at level 1",
+    "perk": "Field offices in Copper Lane and Dunn Mountains states start at level 1",
     "ideals": { "trade": -20, "taxes": -10, "labor": 30, "energy": -80, "tech": -30, "defense": -10, "social": 10, "federal": -30, "foreign": -10 },
     "topIssues": ["energy", "labor", "tech"]
   },
@@ -42,7 +42,7 @@
     "topIssues": ["trade", "labor", "tech"]
   },
   {
-    "id": "fsh", "name": "Island Fishers", "description": "Fishing crews, boat operators, and processors. Also found in Saltmarsh.",
+    "id": "fsh", "name": "Island Fishers", "description": "Fishing crews, boat operators, and processors. Also found in Seamarsh.",
     "baseTurnout": 0.55, "volatility": 1.0,
     "perk": "Visits to states with 6 or fewer electoral votes are 50% stronger",
     "ideals": { "trade": 0, "taxes": -10, "labor": 10, "energy": 40, "tech": -10, "defense": 20, "social": 20, "federal": -60, "foreign": 30 },
