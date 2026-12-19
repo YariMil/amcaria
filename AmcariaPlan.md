@@ -234,6 +234,14 @@ The 18 values sum to 147 electoral votes.
 | Aldermark | Young overseas democracy under pressure from a larger power |
 | Karsh Federation | The distant power pressuring Aldermark; neither villain nor friend in the text, just a rival |
 
+**The current government.** Amcaria is governed by the opposition party, the one generated at the convention (Section 6), and that government is moderately popular. There is no incumbency: the sim has no incumbent bonus or penalty, and neither candidate is the sitting leader. During the campaign the government acts as a caretaker that keeps the country stable. It handles crises in the background and never acts against the player's interests, even though it belongs to the other party.
+
+What this means for content:
+
+- The player is a candidate, not the government. Answers are statements, pledges ("if elected, my government will...") and campaign actions such as visits. They never change policy, borders or budgets directly.
+- News items may say what the government did, but only as steadying background (asking for calm, sending relief). Government actions have no effect in the sim and are never a hidden attack on the player.
+- The opposition is generated at the convention, so primary and convention items say "the government" without naming its party. From G1 on, items use the opposition party's name.
+
 ## 4. Demographics
 
 There are 12 demographic blocs; each state is a mix of all 12 whose shares sum to 100%, and each bloc has its own turnout, persuadability, ideal positions on the nine issues (Section 5), and a perk if you choose it as a key demographic.
@@ -353,6 +361,8 @@ The player can have at most 2 research items running at once. The Tech and Profe
 **Drafting.** When an Outline finishes, the player drafts: the game shows 3 policy cards for that issue and the player keeps one. The 3 are the card closest to the current position plus 2 others, with at least one on each side of 0 if available. Plan and Signature steps do not redraft; they deepen the same policy and let the player pick one of two riders (small perks) for that tier. Locked founding planks can be deepened but their position cannot change.
 
 **Changing your mind.** Replacing a card with a different position lowers credibility by `abs(change in position) / 10` (maximum 15), resets that issue to Outline clarity, and removes the old card's resonance. Positions only move through cards; events can lock in a position change only if the player picks that answer and has no stronger card on the issue.
+
+**Redrafting.** Every issue that holds a card (Outline, Plan or Signature, but not a locked founding plank) has a Redraft button on the research screen. Redrafting costs 2 action points and no funds, uses no research slot, and opens the draft screen at once, during the action phase: 3 cards for that issue, chosen the same way as an Outline draft but never including the card already held. The 2 AP are spent when the draft opens. The player may keep the current card instead, at no credibility cost. Keeping a card at a different position applies the change-of-mind rule above. If a research step is running on the issue when it is redrafted, that step is cancelled and its funds are not refunded.
 
 **Card library.** The v1 target is 54 policy cards (9 issues x 6 positions at -80, -50, -20, +20, +50, +80), each with Outline, Plan and Signature text, plus 12 wildcard cards unlocked by events. Card record:
 
@@ -580,6 +590,7 @@ The player manages three spendable resources (funds, action points, credibility)
 | Donor dinner | 1 | None | Raises `$0.5M + $0.15M x (donor appeal - 3)` | Each dinner in the same week is worth 60% of the one before |
 | Small-dollar drive | 1 | $0.1M | Raises `$0.3M x (1 + max(0, momentum) / 10)` | None |
 | Research (Section 5) | 1 to 3 | $0.3M to $1.5M | Outline, Plan or Signature on one issue | At most 2 running at once; at most 2 Signature cards |
+| Redraft (Section 5) | 2 | None | Opens a draft of 3 new cards for an issue that already holds a card; takes effect at once | Not on founding planks; keeping a card at a different position costs credibility (change-of-mind rule) |
 | Opposition research | 1 | $0.30M | Reveals one hidden vulnerability of the opposing candidate (each candidate has 3) with 70% success | Can fail (30%); once all three are found, the action is unavailable |
 | Attack ad (state or bloc) | 1 | Same cost as a TV wave | Cuts the opponent's support among the target bloc(s) by pressure-equivalent effect; if it uses a revealed vulnerability, x1.6 | Backlash chance 25% (10% if the attack uses a revealed vulnerability): -4 credibility and the attack's effect reversed at half strength for that bloc |
 | Rapid response | 1 | $0.20M | After an opposition attack, halves its effect for that week | Only available the week it happens |
@@ -711,7 +722,7 @@ Round score for each side: `0.5 x stat1 + 0.5 x stat2 + issueFit + prep + noise`
 
 Version 1 should cover every issue in at least 6 items, every bloc in at least 12, and every region in at least 8.
 
-**Writing guide.** Prompts under 60 words, answers under 25. Keep a serious core and allow dark humor in about 1 item in 6 (for example a campaign bus that breaks down, or a donor who asks for a statue). No hot-button culture topics; use economic, regional and security framings. Every answer needs a cost.
+**Writing guide.** Prompts under 60 words, answers under 25. Keep a serious core and allow dark humor in about 1 item in 6 (for example a campaign bus that breaks down, or a donor who asks for a statue). No hot-button culture topics; use economic, regional and security framings. Every answer needs a cost. The player speaks and acts as a candidate, never as the government (Section 3, "The current government").
 
 ## 10. Simulation and polling model
 
