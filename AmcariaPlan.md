@@ -722,7 +722,7 @@ Round score for each side: `0.5 x stat1 + 0.5 x stat2 + issueFit + prep + noise`
 
 Version 1 should cover every issue in at least 6 items, every bloc in at least 12, and every region in at least 8.
 
-**Writing guide.** Prompts under 60 words, answers under 25. Keep a serious core and allow dark humor in about 1 item in 6 (for example a campaign bus that breaks down, or a donor who asks for a statue). No hot-button culture topics; use economic, regional and security framings. Every answer needs a cost. The player speaks and acts as a candidate, never as the government (Section 3, "The current government").
+**Writing guide.** Prompts under 60 words, answers under 25. Keep a serious core and allow dark humor in about 1 item in 6 (for example a campaign bus that breaks down, or a donor who asks for a statue). No hot-button culture topics; use economic, regional and security framings. Every answer needs a cost. The player speaks and acts as a candidate, never as the government (Section 3, "The current government"). Any content written for the game should be treated as a placeholder and documented so the player can fill in real writing later.
 
 ## 10. Simulation and polling model
 
